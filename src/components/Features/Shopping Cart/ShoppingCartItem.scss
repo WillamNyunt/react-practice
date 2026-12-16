@@ -1,0 +1,21 @@
+.cart-item {
+    &__qty {
+        min-width: 2.5rem;
+        padding: 0.2rem 0.5rem;
+        border-radius: 999px;
+        text-align: center;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #aa3bff;
+        background: rgba(#aa3bff, 0.1);
+    }
+
+    &__title {
+        font-weight: 600;
+    }
+
+    &__price {
+        font-size: 0.9rem;
+        color: #6b7280;
+    }
+}

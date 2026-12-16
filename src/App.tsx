@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import ToDoList from './components/ToDoList'
+import ShoppingCart from './components/Features/Shopping Cart/ShoppingCart'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <section id="center">
-        <ToDoList/>
+        <ShoppingCart/>
       </section>
 
       <div className="ticks"></div>
